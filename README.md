@@ -11,7 +11,7 @@
 
 
 <div align="center">
-<img width= "570" alt="image" src="https://files.catbox.moe/zk4vpg.png" />
+<img width= "670" alt="image" src="https://files.catbox.moe/zk4vpg.png" />
 
 
 <table align="center">
