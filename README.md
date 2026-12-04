@@ -11,7 +11,7 @@
 
 
 <div align="center">
-<img width= "370" alt="image" src="https://files.catbox.moe/000v43.png" />
+<img width= "770" alt="image" src="https://files.catbox.moe/zk4vpg.png" />
 
 
 <table align="center">
@@ -75,21 +75,21 @@
   <tr>
     <td>
       <a href="https://pjpupper.atabook.org/">
-        <img width="100" src="https://files.catbox.moe/k1kjoc.png" />
+        <img width="100" src="https://files.catbox.moe/t1m8vn.png" />
       </a>
     </td>
     <td>
       <a href="https://rentry.co/pjpupper">
-        <img width="100" src="https://files.catbox.moe/vc3zvi.png" />
+        <img width="100" src="https://files.catbox.moe/awibne.png" />
     </td>
     <td>
       <a href="https://passportdex.com/pjpupper">
-        <img width="100" src="https://files.catbox.moe/uxph7a.png" />
+        <img width="100" src="https://files.catbox.moe/993b15.png" />
       </a>
     </td>
     <td>
       <a href="https://pjpupper.straw.page/">
-        <img width="100" src="https://files.catbox.moe/khpcno.png" />
+        <img width="100" src="https://files.catbox.moe/s5cik2.png" />
     </td>
   </tr>
 </table>
