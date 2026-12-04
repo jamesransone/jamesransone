@@ -1,5 +1,5 @@
 <div align="center">
-<img width= "350" alt="image" src="https://files.catbox.moe/y1a4vc.png" />
+<img width= "550" alt="image" src="https://i.postimg.cc/vZkjQmNv/a.png" />
   <br>
   </br>
 <div align="center">
