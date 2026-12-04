@@ -1,5 +1,5 @@
 <div align="center">
-<img width= "650" alt="image" src="https://i.postimg.cc/vZkjQmNv/a.png" />
+<img width= "450" alt="image" src="https://i.postimg.cc/vZkjQmNv/a.png" />
   <br>
   </br>
 <div align="center">
@@ -11,7 +11,7 @@
 
 
 <div align="center">
-<img width= "670" alt="image" src="https://files.catbox.moe/zk4vpg.png" />
+<img width= "490" alt="image" src="https://files.catbox.moe/zk4vpg.png" />
 
 
 <table align="center">
