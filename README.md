@@ -64,7 +64,7 @@
 
   <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lacquer&size=18&duration=4986&pause=10&delay=10&color=88281E&center=true&vCenter=true&width=435&lines=lovin'+you+is+more+than+just+a+dream+come+true%2C;and+everything+that+I+do+is+out+of+lovin'+you.;+la+la+la+la+la+la+la...+do+do+do+do+do...;AAAAAAAAAHHHHH+!!!+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Sedgwick+Ave+Display&size=19&pause=1000&color=88281E&width=435&lines=Honey+claws+got+the+psalms+for+the+junky+church%2C;Runny+gaws+hitting+pause+so+your+body+don't+hurt!;I+think+I'm+finally+perched+on+a+tree+to+desert.;The+underground+coma+sound+bullshit+that's+the+worst.;D+d+d+d+d+d+d+d+d+digital+animal+freaking+folks!;D+d+d+d+d+d+d+d+d+digital+animal+freaking+folks!" alt="Typing SVG" /></a>
 
 
 
